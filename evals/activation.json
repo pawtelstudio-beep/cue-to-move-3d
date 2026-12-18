@@ -1,0 +1,50 @@
+[
+  {
+    "query": "Retarget a walk in Blender and check why one shoe skates.",
+    "should_trigger": true
+  },
+  {
+    "query": "Add subtitles to the final robot animation. Leave the picture untouched.",
+    "should_trigger": false
+  },
+  {
+    "query": "Make a chrome material for a still render of a robot.",
+    "should_trigger": false
+  },
+  {
+    "query": "Match the grip as we cut between two animated shots of the same cup.",
+    "should_trigger": true
+  },
+  {
+    "query": "Run a contact check on these 3D motion samples. Report missing frames.",
+    "should_trigger": true
+  },
+  {
+    "query": "Animate the letters in a 3D title reveal.",
+    "should_trigger": false
+  },
+  {
+    "query": "The far fingertip vanishes in this 3D shot. Should I change the rig?",
+    "should_trigger": true
+  },
+  {
+    "query": "Plan a shy wave for my 3D character in four seconds.",
+    "should_trigger": true
+  },
+  {
+    "query": "Cut an existing CG short to 15 seconds without changing the gestures.",
+    "should_trigger": false
+  },
+  {
+    "query": "Fix the hand floating through a moving button in a Blender scene.",
+    "should_trigger": true
+  },
+  {
+    "query": "Design a static printable button housing in CAD.",
+    "should_trigger": false
+  },
+  {
+    "query": "Explain how to replace a faulty switch on a real keyboard.",
+    "should_trigger": false
+  }
+]

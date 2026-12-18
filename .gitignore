@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.blend[0-9]*
+build/
+frames/
+hold.csv
+contact.csv
+controls.json
+.DS_Store
+Thumbs.db
+.env
+.venv/
+/.agents/skills/cuetomove-3d-character-animation/

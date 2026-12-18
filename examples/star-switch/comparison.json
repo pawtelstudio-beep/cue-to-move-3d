@@ -1,0 +1,117 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "scope": "One 3D landmark pair",
+  "start": 56,
+  "end": 84,
+  "units": "scene units",
+  "tolerance": 0.002,
+  "coverage": {
+    "requested": 29,
+    "measured": 29,
+    "occluded": 0,
+    "missing": 0
+  },
+  "first_failure": null,
+  "peak": {
+    "frame": 56,
+    "gap": 0.0
+  },
+  "failed_ranges": [],
+  "missing_ranges": [],
+  "occluded_ranges": [],
+  "limit": "Distance alone cannot determine direction, penetration or full mesh contact.",
+  "next_check": "Check both markers against their surfaces and review neighboring geometry at playback speed.",
+  "components": {
+    "unit_normal": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "normal_peak": {
+      "frame": 56,
+      "gap": 0.0
+    },
+    "tangential_peak": {
+      "frame": 56,
+      "gap": 0.0
+    },
+    "limit": "Unsigned magnitudes on a plane with fixed orientation. They cannot establish direction, collision or intentional motion. Total distance determines the verdict."
+  },
+  "baseline": {
+    "status": "FAIL",
+    "exit_code": 1,
+    "scope": "One 3D landmark pair",
+    "start": 56,
+    "end": 84,
+    "units": "scene units",
+    "tolerance": 0.002,
+    "coverage": {
+      "requested": 29,
+      "measured": 29,
+      "occluded": 0,
+      "missing": 0
+    },
+    "first_failure": {
+      "frame": 61,
+      "gap": 0.0028306
+    },
+    "peak": {
+      "frame": 70,
+      "gap": 0.01
+    },
+    "failed_ranges": [
+      [
+        61,
+        79
+      ]
+    ],
+    "missing_ranges": [],
+    "occluded_ranges": [],
+    "limit": "Distance alone cannot determine direction, penetration or full mesh contact.",
+    "next_check": "Inspect marker attachment and the surrounding motion at frames 61 (first failure) and 70 (peak) from a second view.",
+    "components": {
+      "unit_normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "normal_peak": {
+        "frame": 56,
+        "gap": 0.0
+      },
+      "tangential_peak": {
+        "frame": 70,
+        "gap": 0.01
+      },
+      "limit": "Unsigned magnitudes on a plane with fixed orientation. They cannot establish direction, collision or intentional motion. Total distance determines the verdict."
+    }
+  },
+  "comparison": {
+    "assumption": "Both tracks use the same frame clock, origin, coordinates and scale.",
+    "comparable": 29,
+    "improved_ranges": [
+      [
+        57,
+        83
+      ]
+    ],
+    "worsened_ranges": [],
+    "resolved_ranges": [
+      [
+        61,
+        79
+      ]
+    ],
+    "regressed_ranges": [],
+    "lost_ranges": [],
+    "recovered_ranges": [],
+    "hand_changed_ranges": [
+      [
+        57,
+        83
+      ]
+    ],
+    "prop_changed_ranges": []
+  }
+}

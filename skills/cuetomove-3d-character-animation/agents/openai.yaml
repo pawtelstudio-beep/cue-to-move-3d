@@ -1,0 +1,4 @@
+interface:
+  display_name: "CueToMove 3D"
+  short_description: "Animate 3D characters and verify hand or foot contact"
+  default_prompt: "Use $cuetomove-3d-character-animation to stage a short 3D character shot and verify the hardest gesture before final rendering."
