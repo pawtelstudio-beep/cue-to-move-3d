@@ -48,6 +48,17 @@ python skills/cuetomove-3d-character-animation/scripts/check_contact.py examples
 
 The checker reads your coordinates. It cannot infer depth or collisions from a film. A hidden contact may need another angle. [See a worked example and exit codes](GUIDE.md#know-when-to-leave-a-take-alone).
 
+### Practice case: distinguish a release from a slipping grip
+
+In [Star Switch](https://pawtelstudio.github.io/cue-to-move-3d/#star-switch), the fingertip is meant to leave the button after the press. Compare the intended contact interval with a longer one using the same public tracks:
+
+```sh
+python skills/cuetomove-3d-character-animation/scripts/check_contact.py examples/star-switch/press.csv --baseline examples/star-switch/slide.csv --start 56 --end 84 --tolerance 0.002 --normal 0 0 1 --json
+python skills/cuetomove-3d-character-animation/scripts/check_contact.py examples/star-switch/press.csv --start 56 --end 90 --tolerance 0.002 --json
+```
+
+The first command returns PASS for 29 measured frames and FAIL for the sliding baseline (10 mm peak). The second returns FAIL, starting at frame 86, because it includes the intentional release. This is a useful check of the contact interval: do not treat every measured separation as an animation defect. Review the shot and choose the interval that matches the gesture. [Measurement details](examples/star-switch/comparison.json).
+
 ## Install
 
 [Download the v04.1.1 skill ZIP](https://github.com/pawtelstudio/cue-to-move-3d/releases/download/v04.1.1/cuetomove-3d-character-animation-v04.1.1.zip) and extract it under `.agents/skills/` in your Codex project. Check that the result is `.agents/skills/cuetomove-3d-character-animation/SKILL.md`. The ZIP contains the skill, guides, scripts, metadata and its MIT license. The Blender scenes and example tracks are in this repository.
