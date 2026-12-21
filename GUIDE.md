@@ -110,6 +110,12 @@ blender -b --factory-startup --disable-autoexec examples/star-switch/star-switch
 
 To evaluate skill selection, give an agent only the queries from the [12 activation cases](evals/activation.json), one per fresh session. Record whether it selects the skill before revealing the expected result. Compare decisions using the name alone and then the name with its description. Repeat in your target client with the skill installed to measure actual automatic selection.
 
+## Changes in v04.1.1
+
+- [Try the grip test](README.md#quick-start) with the standalone checker and both CSV tracks in one archive.
+- Use the current [demo gallery](https://pawtelstudio.github.io/cue-to-move-3d/) and [release downloads](https://github.com/pawtelstudio/cue-to-move-3d/releases/tag/v04.1.1). The source archives for v04.1 contain older website links.
+- The skill, measurement rules, scenes and licensing are unchanged.
+
 ## Changes in v04.1
 
 - A sample exactly at the tolerance passes, including diagonal offsets. Comparisons use the same rule for identifying regressions and fixes.

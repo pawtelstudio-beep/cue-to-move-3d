@@ -21,6 +21,18 @@ This measures one pair of markers on the middle pad and handle. Zero means they 
 
 ## Quick start
 
+**Try the grip test in a clean folder.** [Download the grip test ZIP](https://github.com/pawtelstudio/cue-to-move-3d/releases/download/v04.1.1/cuetomove-grip-test-v04.1.1.zip) and extract it. Open a terminal in the folder containing `check_contact.py`, `fixed.csv` and `slip.csv`. With Python 3.10 or later, run this command.
+
+```sh
+python check_contact.py fixed.csv --baseline slip.csv --start 50 --end 146 --tolerance 0.002
+```
+
+Look for **PASS** on the corrected take and **FAIL** on the baseline. Both results are expected. The original grip slips on frames 58-82. The corrected take passes all 97 frames. No Blender installation or extra packages are needed.
+
+[Release v04.1.1](https://github.com/pawtelstudio/cue-to-move-3d/releases/tag/v04.1.1) adds the test archive and updates links. The [skill ZIP](https://github.com/pawtelstudio/cue-to-move-3d/releases/download/v04.1.1/cuetomove-3d-character-animation-v04.1.1.zip) is a separate download for your own projects.
+
+### Run from a source checkout
+
 Run this from the repository root with Python 3.10 or later. To try the comparison you only need the [checker](skills/cuetomove-3d-character-animation/scripts/check_contact.py) and the two CSV files. The check uses the Python standard library and runs locally without Blender or an API key.
 
 ```sh
@@ -38,7 +50,7 @@ The checker reads your coordinates. It cannot infer depth or collisions from a f
 
 ## Install
 
-[Download the v04.1 skill ZIP](https://github.com/pawtelstudio/cue-to-move-3d/releases/download/v04.1/cuetomove-3d-character-animation-v04.1.zip) and extract it under `.agents/skills/` in your Codex project. Check that the result is `.agents/skills/cuetomove-3d-character-animation/SKILL.md`. The ZIP contains the skill, guides, scripts, metadata and its MIT license. The Blender scenes and example tracks are in this repository.
+[Download the v04.1.1 skill ZIP](https://github.com/pawtelstudio/cue-to-move-3d/releases/download/v04.1.1/cuetomove-3d-character-animation-v04.1.1.zip) and extract it under `.agents/skills/` in your Codex project. Check that the result is `.agents/skills/cuetomove-3d-character-animation/SKILL.md`. The ZIP contains the skill, guides, scripts, metadata and its MIT license. The Blender scenes and example tracks are in this repository.
 
 **Try it in this checkout.** Ask your agent to read the [skill instructions](skills/cuetomove-3d-character-animation/SKILL.md) and follow the linked guides for your shot. The movies and Blender examples are optional.
 
@@ -60,7 +72,7 @@ The skill guides acting, blocking, revision and verification. Rendering requires
 
 ## Working in Blender
 
-[Export your own contact points](GUIDE.md#check-your-own-blender-scene) · [Rebuild the scenes](GUIDE.md#rebuild-the-scenes) · [Run the tests](GUIDE.md#run-the-checks) · [Changes in v04.1](GUIDE.md#changes-in-v041)
+[Export your own contact points](GUIDE.md#check-your-own-blender-scene) · [Rebuild the scenes](GUIDE.md#rebuild-the-scenes) · [Run the tests](GUIDE.md#run-the-checks) · [Changes in v04.1.1](GUIDE.md#changes-in-v0411)
 
 ## About this project
 
