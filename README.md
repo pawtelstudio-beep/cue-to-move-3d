@@ -76,7 +76,15 @@ The skill guides acting, blocking, revision and verification. Rendering requires
 
 ## About this project
 
-I’m Agnieszka Pawtel, the creator of Pawtel Studio. I developed this skill with AI assistance to check a change to one part of a gesture while keeping the rest of the shot intact. The mug and button scenes show how I review the measurements alongside the animation.
+**Challenge.** Correct an animation contact error without changing the rest of a gesture or losing the intended performance.
+
+**My role.** I’m Agnieszka Pawtel, the creator of Pawtel Studio. I defined the animation and verification goals and review the measurements alongside the mug and button scenes.
+
+**AI contribution.** I developed the agent skill and measurement workflow with AI assistance. The public checker uses supplied coordinates and deterministic Python checks, not a live AI service.
+
+**Result and validation.** The corrected mug example passes the 97-frame test at a 2 mm tolerance. The original take fails on frames 58-82. This is a reproducible marker-distance comparison, not a guarantee of full physical contact or collision-free motion.
+
+[Reproduce the comparison](#quick-start) or [review the measurement limits](GUIDE.md#know-when-to-leave-a-take-alone).
 
 ## License
 
