@@ -1,21 +1,21 @@
 # CueToMove 3D · Scene and verification guide
 
-[Overview](README.md) · [Watch the demos](https://pawtelstudio-beep.github.io/cue-to-move-3d/) · [Install](README.md#install) · [Scene checks](#check-your-own-blender-scene) · [Tests](#run-the-checks)
+[Overview](README.md) · [Watch the demos](https://pawtelstudio.github.io/cue-to-move-3d/) · [Install](README.md#install) · [Scene checks](#check-your-own-blender-scene) · [Tests](#run-the-checks)
 
 ## Two shots with Mica
 
 | Star Switch | Night Shift |
 | --- | --- |
-| [![Mica presses a coral switch. A small star rises and Mica looks up.](media/star-switch.gif)](https://pawtelstudio-beep.github.io/cue-to-move-3d/#star-switch) | [![Mica rotates a gripper, takes a mug by the handle, lifts it and sets it down.](media/mica.gif)](https://pawtelstudio-beep.github.io/cue-to-move-3d/#night-shift) |
-| [Watch MP4](https://pawtelstudio-beep.github.io/cue-to-move-3d/#star-switch) · [Blender scene](examples/star-switch/star-switch.blend) · [Measurements](examples/star-switch/comparison.json) | [Watch MP4](https://pawtelstudio-beep.github.io/cue-to-move-3d/#night-shift) · [Blender scene](examples/night-shift/night-shift.blend) · [Measurements](examples/night-shift/comparison.json) |
+| [![Mica presses a coral switch. A small star rises and Mica looks up.](media/star-switch.gif)](https://pawtelstudio.github.io/cue-to-move-3d/#star-switch) | [![Mica rotates a gripper, takes a mug by the handle, lifts it and sets it down.](media/mica.gif)](https://pawtelstudio.github.io/cue-to-move-3d/#night-shift) |
+| [Watch MP4](https://pawtelstudio.github.io/cue-to-move-3d/#star-switch) · [Blender scene](examples/star-switch/star-switch.blend) · [Measurements](examples/star-switch/comparison.json) | [Watch MP4](https://pawtelstudio.github.io/cue-to-move-3d/#night-shift) · [Blender scene](examples/night-shift/night-shift.blend) · [Measurements](examples/night-shift/comparison.json) |
 
 Both shots are silent, six seconds long and numbered 0-179 at 30 fps. Mica is an original mechanical character with three finger pads and an opposing thumb. Adapt the contact points to the anatomy of your own character.
 
 ## Button close-up
 
-[![Half-speed close-up of Mica pressing the switch, following its rise and lifting the fingertip clear.](media/star-switch-detail.gif)](https://pawtelstudio-beep.github.io/cue-to-move-3d/#detail)
+[![Half-speed close-up of Mica pressing the switch, following its rise and lifting the fingertip clear.](media/star-switch-detail.gif)](https://pawtelstudio.github.io/cue-to-move-3d/#detail)
 
-[Watch the wider close-up at half speed](https://pawtelstudio-beep.github.io/cue-to-move-3d/#detail) · [Watch the full shot at normal speed](https://pawtelstudio-beep.github.io/cue-to-move-3d/#star-switch)
+[Watch the wider close-up at half speed](https://pawtelstudio.github.io/cue-to-move-3d/#detail) · [Watch the full shot at normal speed](https://pawtelstudio.github.io/cue-to-move-3d/#star-switch)
 
 The close-up shows frames 30-111 of the original shot. Frame numbers below use the original 30 fps timeline.
 
@@ -115,8 +115,8 @@ To evaluate skill selection, give an agent only the queries from the [12 activat
 - A sample exactly at the tolerance passes, including diagonal offsets. Comparisons use the same rule for identifying regressions and fixes.
 - Camera checks detect changes to the enabled render region, its four edges and the crop setting. Inactive borders are ignored.
 - For camera snapshots saved with v04, run `--save` again on the approved scene using a new filename. Older snapshots without cameras still work.
-- The [button close-up](https://pawtelstudio-beep.github.io/cue-to-move-3d/#detail) shows the original press and release at half speed.
+- The [button close-up](https://pawtelstudio.github.io/cue-to-move-3d/#detail) shows the original press and release at half speed.
 
 ## Credits and usage
 
-[License and demonstration terms](LICENSE) · [Pawtel Studio](https://pawtelstudio-beep.github.io/pawtelstudio-beep/) · [Agnieszka Pawtel](https://www.linkedin.com/in/pawtel/)
+[License and demonstration terms](LICENSE) · [Pawtel Studio](https://pawtelstudio.github.io/pawtelstudio/) · [Agnieszka Pawtel](https://www.linkedin.com/in/pawtel/)

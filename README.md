@@ -4,9 +4,9 @@
 
 An agent skill for 3D character animation. Stage a gesture, check where a grip slips and compare two takes frame by frame. Use your own characters, rigs and visual style.
 
-[Watch the demos](https://pawtelstudio-beep.github.io/cue-to-move-3d/) · [Quick start](#quick-start) · [Install](#install) · [Scene and verification guide](GUIDE.md)
+[Watch the demos](https://pawtelstudio.github.io/cue-to-move-3d/) · [Quick start](#quick-start) · [Install](#install) · [Scene and verification guide](GUIDE.md)
 
-[![Mica lifts a mug. The handle slips away on the left and stays in the gripper on the right.](media/comparison.gif)](https://pawtelstudio-beep.github.io/cue-to-move-3d/)
+[![Mica lifts a mug. The handle slips away on the left and stays in the gripper on the right.](media/comparison.gif)](https://pawtelstudio.github.io/cue-to-move-3d/)
 
 **Same gesture, different grip.** At frame 70 the gap drops from **44 mm to 0 mm**. The revision changes only the mug’s horizontal path. Mica’s wrist turn, finger closure, camera and timing stay the same.
 
@@ -14,10 +14,10 @@ This measures one pair of markers on the middle pad and handle. Zero means they 
 
 ## Watch Mica
 
-| [Star Switch](https://pawtelstudio-beep.github.io/cue-to-move-3d/#star-switch) | [Night Shift](https://pawtelstudio-beep.github.io/cue-to-move-3d/#night-shift) |
+| [Star Switch](https://pawtelstudio.github.io/cue-to-move-3d/#star-switch) | [Night Shift](https://pawtelstudio.github.io/cue-to-move-3d/#night-shift) |
 | --- | --- |
-| [![Mica presses a switch and looks up at a star.](media/star-switch.gif)](https://pawtelstudio-beep.github.io/cue-to-move-3d/#star-switch) | [![Mica turns the wrist, takes a mug and sets it down.](media/mica.gif)](https://pawtelstudio-beep.github.io/cue-to-move-3d/#night-shift) |
-| [Play the shot](https://pawtelstudio-beep.github.io/cue-to-move-3d/#star-switch) · [Slow motion](https://pawtelstudio-beep.github.io/cue-to-move-3d/#detail) | [Play the shot](https://pawtelstudio-beep.github.io/cue-to-move-3d/#night-shift) · [Measurements](examples/night-shift/comparison.json) |
+| [![Mica presses a switch and looks up at a star.](media/star-switch.gif)](https://pawtelstudio.github.io/cue-to-move-3d/#star-switch) | [![Mica turns the wrist, takes a mug and sets it down.](media/mica.gif)](https://pawtelstudio.github.io/cue-to-move-3d/#night-shift) |
+| [Play the shot](https://pawtelstudio.github.io/cue-to-move-3d/#star-switch) · [Slow motion](https://pawtelstudio.github.io/cue-to-move-3d/#detail) | [Play the shot](https://pawtelstudio.github.io/cue-to-move-3d/#night-shift) · [Measurements](examples/night-shift/comparison.json) |
 
 ## Quick start
 
@@ -38,7 +38,7 @@ The checker reads your coordinates. It cannot infer depth or collisions from a f
 
 ## Install
 
-[Download the v04.1 skill ZIP](https://github.com/pawtelstudio-beep/cue-to-move-3d/releases/download/v04.1/cuetomove-3d-character-animation-v04.1.zip) and extract it under `.agents/skills/` in your Codex project. Check that the result is `.agents/skills/cuetomove-3d-character-animation/SKILL.md`. The ZIP contains the skill, guides, scripts, metadata and its MIT license. The Blender scenes and example tracks are in this repository.
+[Download the v04.1 skill ZIP](https://github.com/pawtelstudio/cue-to-move-3d/releases/download/v04.1/cuetomove-3d-character-animation-v04.1.zip) and extract it under `.agents/skills/` in your Codex project. Check that the result is `.agents/skills/cuetomove-3d-character-animation/SKILL.md`. The ZIP contains the skill, guides, scripts, metadata and its MIT license. The Blender scenes and example tracks are in this repository.
 
 **Try it in this checkout.** Ask your agent to read the [skill instructions](skills/cuetomove-3d-character-animation/SKILL.md) and follow the linked guides for your shot. The movies and Blender examples are optional.
 
@@ -70,4 +70,4 @@ I’m Agnieszka Pawtel, the creator of Pawtel Studio. I developed this skill wit
 
 The [MIT license](skills/cuetomove-3d-character-animation/LICENSE) covers the reusable skill. The tests, evaluation prompts, README text and measurement data are also MIT licensed. Mica, branding, media, Blender files and scene builders have [separate terms for local evaluation](LICENSE).
 
-Agnieszka Pawtel · [Pawtel Studio](https://pawtelstudio-beep.github.io/pawtelstudio-beep/) · [The Fourth Note](https://pawtelstudio-beep.github.io/the-fourth-note/) · [Contact on LinkedIn](https://www.linkedin.com/in/pawtel/)
+Agnieszka Pawtel · [Pawtel Studio](https://pawtelstudio.github.io/pawtelstudio/) · [The Fourth Note](https://pawtelstudio.github.io/the-fourth-note/) · [Contact on LinkedIn](https://www.linkedin.com/in/pawtel/)
