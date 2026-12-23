@@ -125,4 +125,4 @@ To evaluate skill selection, give an agent only the queries from the [12 activat
 
 ## Credits and usage
 
-[License and demonstration terms](LICENSE) · [Pawtel Studio](https://pawtelstudio.github.io/pawtelstudio/) · [Agnieszka Pawtel](https://www.linkedin.com/in/pawtel/)
+[License and demonstration terms](LICENSE) · [Pawtel Studio](https://pawtelstudio.github.io/pawtelstudio/) · [Contact on LinkedIn](https://www.linkedin.com/company/pawtel-studio)

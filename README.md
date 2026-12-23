@@ -89,9 +89,9 @@ The skill guides acting, blocking, revision and verification. Rendering requires
 
 **Challenge.** Correct an animation contact error without changing the rest of a gesture or losing the intended performance.
 
-**My role.** I’m Agnieszka Pawtel, the creator of Pawtel Studio. I defined the animation and verification goals and review the measurements alongside the mug and button scenes.
+**Studio role.** [Pawtel Studio](https://github.com/pawtelstudio) defined the animation and verification goals and reviews the measurements alongside the mug and button scenes.
 
-**AI contribution.** I developed the agent skill and measurement workflow with AI assistance. The public checker uses supplied coordinates and deterministic Python checks, not a live AI service.
+**AI contribution.** The agent skill and measurement workflow were developed with AI assistance. The public checker uses supplied coordinates and deterministic Python checks, not a live AI service.
 
 **Result and validation.** The corrected mug example passes the 97-frame test at a 2 mm tolerance. The original take fails on frames 58-82. This is a reproducible marker-distance comparison, not a guarantee of full physical contact or collision-free motion.
 
@@ -101,4 +101,4 @@ The skill guides acting, blocking, revision and verification. Rendering requires
 
 The [MIT license](skills/cuetomove-3d-character-animation/LICENSE) covers the reusable skill. The tests, evaluation prompts, README text and measurement data are also MIT licensed. Mica, branding, media, Blender files and scene builders have [separate terms for local evaluation](LICENSE).
 
-Agnieszka Pawtel · [Pawtel Studio](https://pawtelstudio.github.io/pawtelstudio/) · [The Fourth Note](https://pawtelstudio.github.io/the-fourth-note/) · [Contact on LinkedIn](https://www.linkedin.com/in/pawtel/)
+[Pawtel Studio](https://pawtelstudio.github.io/pawtelstudio/) · [The Fourth Note](https://pawtelstudio.github.io/the-fourth-note/) · [Contact on LinkedIn](https://www.linkedin.com/company/pawtel-studio)
